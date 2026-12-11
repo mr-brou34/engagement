@@ -1,0 +1,7 @@
+_qa/
+
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vercel
